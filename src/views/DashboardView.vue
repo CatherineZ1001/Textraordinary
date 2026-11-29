@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { RouterLink } from 'vue-router'
 import DailyChallengeCard from '@/components/daily/DailyChallengeCard.vue'
+import PracticeHistory from '@/components/history/PracticeHistory.vue'
 import { useAuth } from '@/auth/useAuth'
 
 const { user } = useAuth()
@@ -13,9 +13,10 @@ const name = computed(() => user.value?.displayName || user.value?.email || 'the
     <h1>Welcome, {{ name }}!</h1>
     <p class="lede">
       This is your member dashboard. Every scenario you play is saved to your
-      <RouterLink :to="{ name: 'history' }">practice history</RouterLink>.
+      practice history below.
     </p>
     <DailyChallengeCard />
+    <PracticeHistory />
   </main>
 </template>
 
