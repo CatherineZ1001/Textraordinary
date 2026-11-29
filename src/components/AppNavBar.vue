@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { useAuth } from '@/auth/useAuth'
 import { toAuthMessage } from '@/auth/errors'
@@ -18,10 +18,32 @@ const tinted = computed(() =>
 const plain = computed(() => route.name === 'scenarios')
 
 const menuOpen = ref(false)
+// Dropdown under the avatar, holding the link to the profile page
+const accountOpen = ref(false)
 watch(
   () => route.fullPath,
-  () => (menuOpen.value = false),
+  () => {
+    menuOpen.value = false
+    accountOpen.value = false
+  },
 )
+
+// Close the account dropdown on a click outside it or on Escape
+const accountMenu = ref<HTMLElement | null>(null)
+function onPointerDown(event: PointerEvent) {
+  if (accountOpen.value && !accountMenu.value?.contains(event.target as Node)) accountOpen.value = false
+}
+function onKeyDown(event: KeyboardEvent) {
+  if (event.key === 'Escape') accountOpen.value = false
+}
+onMounted(() => {
+  document.addEventListener('pointerdown', onPointerDown)
+  document.addEventListener('keydown', onKeyDown)
+})
+onBeforeUnmount(() => {
+  document.removeEventListener('pointerdown', onPointerDown)
+  document.removeEventListener('keydown', onKeyDown)
+})
 
 const links = computed(() => [
   { to: '/practice', label: 'Practice' },
@@ -30,11 +52,9 @@ const links = computed(() => [
         { to: '/daily', label: 'Daily' },
         { to: '/history', label: 'History' },
         { to: '/dashboard', label: 'Dashboard' },
-        { to: '/profile', label: 'Profile' },
       ]
     : []),
   ...(isAdmin.value ? [{ to: '/admin/scenarios', label: 'Admin' }] : []),
-  { to: '/about', label: 'About' },
 ])
 
 const initials = computed(() => {
@@ -96,14 +116,25 @@ async function signOut() {
 
         <div v-if="ready" class="account">
           <template v-if="user">
-            <RouterLink
-              to="/profile"
-              class="avatar"
-              :title="user.email ?? undefined"
-              aria-label="Your profile"
-            >
-              {{ initials }}
-            </RouterLink>
+            <div ref="accountMenu" class="account-menu">
+              <button
+                class="avatar"
+                type="button"
+                :title="user.email ?? undefined"
+                aria-label="Account menu"
+                aria-haspopup="true"
+                :aria-expanded="accountOpen"
+                aria-controls="account-dropdown"
+                @click="accountOpen = !accountOpen"
+              >
+                {{ initials }}
+              </button>
+              <div v-if="accountOpen" id="account-dropdown" class="dropdown">
+                <RouterLink to="/profile" class="dropdown-item" @click="accountOpen = false">
+                  Profile
+                </RouterLink>
+              </div>
+            </div>
             <button class="pill pill-ghost" type="button" @click="signOut">Sign out</button>
           </template>
           <template v-else>
@@ -303,8 +334,40 @@ async function signOut() {
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.02em;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
 }
 
+/* Account dropdown, opened from the avatar */
+.account-menu {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 160px;
+  padding: 6px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgba(43, 53, 65, 0.14);
+}
+
+.bar .dropdown-item {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--navy);
+}
+.bar .dropdown-item:hover,
+.bar .dropdown-item.router-link-active {
+  background: var(--powder-soft);
+}
 
 .menu-toggle {
   display: none;
@@ -373,6 +436,12 @@ async function signOut() {
 
   .account {
     justify-content: space-between;
+  }
+
+  /* The avatar sits at the left of the open menu, so the dropdown opens to the right */
+  .dropdown {
+    left: 0;
+    right: auto;
   }
 }
 </style>
