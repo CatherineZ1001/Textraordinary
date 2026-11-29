@@ -1,14 +1,19 @@
 <script setup lang="ts">
-import { onMounted, ref } from 'vue'
-import { RouterLink } from 'vue-router'
+import { computed, onMounted, ref } from 'vue'
+import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { FirebaseError } from 'firebase/app'
 import { listScenarios } from '@/data/scenarios'
+import { CATEGORIES } from '@/data/scenarioDraft'
 import { useAuth } from '@/auth/useAuth'
-import type { Scenario } from '@/types/scenario'
+import type { Scenario, ScenarioCategory } from '@/types/scenario'
 
 // Scenario list (/practice). One lime panel: a large "Scenarios" title on the left and a
 // numbered list on the right, rows separated by hairlines. Each row opens /practice/:id.
+// Category buttons above the list filter it; the choice is kept in the URL (?category=family)
+// so coming back from a scenario keeps the filter.
 const { isSignedIn } = useAuth()
+const route = useRoute()
+const router = useRouter()
 const scenarios = ref<Scenario[]>([])
 const loadState = ref<'loading' | 'ready' | 'error'>('loading')
 const loadError = ref('')
@@ -28,6 +33,18 @@ async function load() {
   }
 }
 
+/** The selected category, or null for all of them */
+const category = computed<ScenarioCategory | null>(() => {
+  const value = route.query.category
+  return CATEGORIES.find((c) => c === value) ?? null
+})
+function selectCategory(value: ScenarioCategory | null) {
+  void router.replace({ query: value ? { category: value } : {} })
+}
+const shown = computed(() =>
+  category.value ? scenarios.value.filter((s) => s.category === category.value) : scenarios.value,
+)
+
 /** "001", "002", ... from the scenario's order (or its position) */
 const number = (s: Scenario, i: number) => String(s.order ?? i + 1).padStart(3, '0')
 
@@ -40,7 +57,8 @@ onMounted(load)
       <header class="intro">
         <h1>Scenarios</h1>
         <p v-if="loadState === 'ready' && scenarios.length" class="count">
-          {{ scenarios.length }} conversations to practice
+          {{ shown.length }} {{ category ?? '' }}
+          {{ shown.length === 1 ? 'conversation' : 'conversations' }} to practice
         </p>
         <RouterLink v-if="isSignedIn" :to="{ name: 'daily' }" class="daily">
           Today's daily challenge <span aria-hidden="true">→</span>
@@ -66,14 +84,32 @@ onMounted(load)
         <p v-else-if="scenarios.length === 0" class="status">No scenarios yet.</p>
 
         <template v-else>
-          <div class="columns" aria-hidden="true">
+          <fieldset class="filter">
+            <legend class="eyebrow">Category</legend>
+            <div class="presets" role="radiogroup" aria-label="Category">
+              <button
+                v-for="c in [null, ...CATEGORIES]"
+                :key="c ?? 'all'"
+                type="button"
+                role="radio"
+                :aria-checked="category === c"
+                :class="{ on: category === c }"
+                @click="selectCategory(c)"
+              >
+                {{ c ?? 'All' }}
+              </button>
+            </div>
+          </fieldset>
+
+          <p v-if="shown.length === 0" class="status">No scenarios in this category yet.</p>
+          <div v-else class="columns" aria-hidden="true">
             <span></span>
             <span>Scenario</span>
             <span>Aim for</span>
             <span class="right">Category</span>
           </div>
           <ol class="rows">
-            <li v-for="(s, i) in scenarios" :key="s.id">
+            <li v-for="(s, i) in shown" :key="s.id">
               <RouterLink :to="{ name: 'practice', params: { id: s.id } }" class="row">
                 <span class="num">{{ number(s, i) }}</span>
                 <span class="title">{{ s.title }}</span>
@@ -144,6 +180,46 @@ h1 {
   width: 120px;
   margin-top: auto;
   fill: var(--navy);
+}
+
+/* ---- Right: category filter, same pill buttons as the dashboard's date filter -- */
+.filter {
+  margin: 0 0 24px;
+  padding: 0;
+  border: 0;
+}
+.filter legend {
+  margin-bottom: 10px;
+  color: var(--ink-soft);
+}
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.presets button {
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--navy);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+.presets button:hover {
+  border-color: var(--navy);
+}
+.presets button.on {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: var(--white);
+}
+.presets button:focus-visible {
+  outline: 2px solid var(--slate);
+  outline-offset: 2px;
 }
 
 /* ---- Right: the numbered list -------------------------------------------- */

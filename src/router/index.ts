@@ -17,6 +17,9 @@ declare module 'vue-router' {
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
+  // Links with a #hash (like /dashboard#history) scroll to that section, clear of the sticky nav bar;
+  // other navigation is unchanged
+  scrollBehavior: (to) => (to.hash ? { el: to.hash, top: 80, behavior: 'smooth' } : undefined),
   routes: [
     {
       // Until the real home page exists, send visitors to the practice page.
@@ -65,11 +68,10 @@ const router = createRouter({
       ],
     },
     {
-      // Practice history (PBI 17): the member's saved attempts, filtered by date
+      // Practice history (PBI 17) is now at the end of the dashboard; old links still work
       path: '/history',
       name: 'history',
-      component: () => import('../views/HistoryView.vue'),
-      meta: { requiresAuth: true },
+      redirect: { name: 'dashboard', hash: '#history' },
     },
     {
       path: '/login',

@@ -11,8 +11,8 @@ import {
   writeDoc,
 } from './helpers'
 
-// Practice history page (PBI 17): the member's saved attempts with date, scenario, mode and
-// score, filtered by date. Attempts are seeded straight into the emulator on chosen dates.
+// Practice history (PBI 17), at the end of the dashboard: the member's saved attempts with date,
+// scenario, mode and score, filtered by date. Attempts are seeded straight into the emulator on chosen dates.
 
 function round(mode: 'choose' | 'write', text: string, score: number | null, verdict: string) {
   return {
@@ -82,13 +82,14 @@ test('TC-AH-04: the history page lists attempts and filters them by date', async
   })
   await signIn(page, user)
 
-  // Reachable from the nav bar
-  await page
-    .getByRole('navigation', { name: 'Main' })
-    .getByRole('link', { name: 'History' })
-    .click()
-  await expect(page).toHaveURL(/\/history$/)
+  // At the end of the dashboard (where signing in lands); the old /history address redirects there
+  await expect(page).toHaveURL(/\/dashboard$/)
   await expect(page.getByRole('heading', { name: 'Practice history' })).toBeVisible()
+  await expect(
+    page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'History' }),
+  ).toHaveCount(0)
+  await page.goto('/history')
+  await expect(page).toHaveURL(/\/dashboard#history$/)
 
   // All time: every attempt, newest first, with totals
   const rows = page.getByTestId('history-row')
@@ -149,14 +150,14 @@ test('TC-AH-05: a scenario just played shows up in the history', async ({ page }
   const user = await createUser('history-new')
   await signIn(page, user)
 
-  await page.goto('/history')
+  await page.goto('/dashboard')
   await expect(page.getByText("You haven't played any scenarios yet.")).toBeVisible()
 
   await page.goto(`/practice/${SCENARIO.id}`)
   await playOneRound(page, SCENARIO.options.B)
   await page.getByRole('button', { name: 'Finish scenario' }).click()
   await page.getByRole('link', { name: 'See your history' }).click()
-  await expect(page).toHaveURL(/\/history$/)
+  await expect(page).toHaveURL(/\/dashboard#history$/)
 
   const rows = page.getByTestId('history-row')
   await expect(rows).toHaveCount(1)

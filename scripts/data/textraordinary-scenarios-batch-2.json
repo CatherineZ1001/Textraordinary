@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "sc-017",
+    "order": 17,
+    "title": "Correcting credit before a team announcement",
+    "category": "professional",
+    "tone": "Confident and collegial",
+    "context": "You built a survey, and your coworker analyzed the responses. Your team lead is posting an announcement in ten minutes. You want both contributions named accurately without minimizing your coworker's work.",
+    "contact": {
+      "name": "Imani",
+      "role": "Team lead"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "I'm posting that Dev built and analyzed the survey. Sound right?",
+            "time": "9:20 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Looks good! I helped too, but don't worry about changing it now.",
+            "reaction": "Okay, I'll keep the draft unchanged for now."
+          },
+          {
+            "id": "b",
+            "text": "Dev didn't build it. I'm tired of other people getting my credit.",
+            "reaction": "I didn't realize the draft was inaccurate; let's correct the facts."
+          },
+          {
+            "id": "c",
+            "text": "I built the survey; Dev analyzed the responses. Could you credit both parts?",
+            "reaction": "Thanks for separating the contributions."
+          },
+          {
+            "id": "d",
+            "text": "I helped a bit too, I guess. It's probably not worth changing.",
+            "reaction": "I'm not sure what contribution you want me to include."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "For the final wording, would 'Survey design by you, analysis by Dev' describe the split accurately?",
+            "time": "9:22 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'd leave Dev out since the survey had to exist before anyone could analyze it.",
+            "reaction": "The analysis still needs credit. I'll pause the post until we settle the wording."
+          },
+          {
+            "id": "b",
+            "text": "Whatever. I don't want to seem difficult by asking for credit.",
+            "reaction": "I'll use the factual split rather than leave your work unnamed. Thanks for checking."
+          },
+          {
+            "id": "c",
+            "text": "I'd say we both did everything so nobody feels awkward.",
+            "reaction": "I'll keep the roles specific so the announcement stays accurate."
+          },
+          {
+            "id": "d",
+            "text": "Yes, that credits both parts accurately.",
+            "reaction": "Great, I'll use that wording in the announcement."
+          }
+        ],
+        "correctOptionId": "d"
+      }
+    ]
+  },
+  {
+    "id": "sc-018",
+    "order": 18,
+    "title": "Responding to an extra request before file delivery",
+    "category": "professional",
+    "tone": "Helpful with clear limits",
+    "context": "You're delivering a flyer at noon. Your agreement covers one flyer; two extra sizes require a separate quote. You can deliver the original on time and ask about the extra sizes now, but can't promise their price or timing yet.",
+    "contact": {
+      "name": "Diego",
+      "role": "Client"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "Before you send the flyer, can you throw in two other sizes? Should be quick, right?",
+            "time": "11:35 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Sure, I'll include them all at noon for the same price.",
+            "reaction": "Thanks, I'll expect the full set at noon."
+          },
+          {
+            "id": "b",
+            "text": "That's outside scope. Read the agreement.",
+            "reaction": "I'm asking whether we can add them, not trying to ignore the agreement."
+          },
+          {
+            "id": "c",
+            "text": "I can deliver the agreed flyer at noon. The extra sizes need a separate quote; which sizes do you need?",
+            "reaction": "I'll explain what the extras are for."
+          },
+          {
+            "id": "d",
+            "text": "I'll see what I can squeeze in and send whatever's ready.",
+            "reaction": "I need to know what files to expect."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "The extras are a square image and a wide banner for next week's event. Can you price those while still sending the original at noon?",
+            "time": "11:37 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'll hold every file until we've settled the extras.",
+            "reaction": "I still need the flyer we already agreed on."
+          },
+          {
+            "id": "b",
+            "text": "Yes, I'll send the original at noon and quote the two extras separately.",
+            "reaction": "That keeps the original delivery clear."
+          },
+          {
+            "id": "c",
+            "text": "The extras will cost the same as the flyer. I haven't checked, but that should be close enough.",
+            "reaction": "I'd rather receive a quote you've actually checked."
+          },
+          {
+            "id": "d",
+            "text": "I'm sorry this has become so complicated. Maybe I shouldn't have taken the job.",
+            "reaction": "I just need the original delivery and a clear quote for the extras."
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "I'm updating my team now. Can I tell them the two extras are confirmed for tomorrow?",
+            "time": "11:39 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Please mark them as awaiting a quote, not confirmed. The original flyer is still due at noon.",
+            "reaction": "Understood. I'll mark the extras as pending and keep the noon flyer delivery."
+          },
+          {
+            "id": "b",
+            "text": "Yes, put tomorrow down. I'll figure out the schedule afterward.",
+            "reaction": "I'll treat that as a commitment for tomorrow. Thanks."
+          },
+          {
+            "id": "c",
+            "text": "Please keep the whole project off the team update until I've priced every part.",
+            "reaction": "They need the delivery status. I'll list the extras as unconfirmed for now."
+          },
+          {
+            "id": "d",
+            "text": "Probably tomorrow, but don't hold me to it.",
+            "reaction": "I'll list the extras as unconfirmed rather than give them a date."
+          }
+        ],
+        "correctOptionId": "a"
+      }
+    ]
+  },
+  {
+    "id": "sc-019",
+    "order": 19,
+    "title": "Stopping the wrong attachment from circulating",
+    "category": "professional",
+    "tone": "Direct and responsible",
+    "context": "You accidentally sent a coworker an internal worksheet instead of the approved event schedule. The worksheet isn't for volunteers. You have the approved schedule ready and can send it now; you don't know whether anyone else has received the worksheet.",
+    "contact": {
+      "name": "Jin",
+      "role": "Coworker"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "This attachment has internal notes in it. I'm about to forward the schedule to volunteers. Is this really the right file?",
+            "time": "10:10 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "It's probably fine. They can ignore the internal notes.",
+            "reaction": "I'm not comfortable forwarding this version."
+          },
+          {
+            "id": "b",
+            "text": "You should have checked the filename before opening it.",
+            "reaction": "I opened the file you sent so I could forward the schedule."
+          },
+          {
+            "id": "c",
+            "text": "Wrong attachment, sorry. Please don't forward it; I'll send the approved schedule now.",
+            "reaction": "I'll pause the forward while we sort out the file."
+          },
+          {
+            "id": "d",
+            "text": "I'll sort it out later. Just don't send anything for now.",
+            "reaction": "I'll hold off, but the volunteers are waiting for their schedule."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I haven't forwarded it, but I saved a copy in the volunteer folder. Should I remove that one?",
+            "time": "10:12 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'd leave it there and upload the correct file next to it.",
+            "reaction": "That could still leave the internal version available."
+          },
+          {
+            "id": "b",
+            "text": "Can you clear the entire folder? I'd rather start over than worry about this.",
+            "reaction": "The folder also contains other materials we still need."
+          },
+          {
+            "id": "c",
+            "text": "I'll assume nobody will open it before we finish this conversation.",
+            "reaction": "I'd rather not rely on that assumption."
+          },
+          {
+            "id": "d",
+            "text": "Yes, please remove that copy. I'll send the approved schedule for the folder.",
+            "reaction": "I'll remove the wrong file from that folder."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "I've removed the worksheet from the volunteer folder. The folder shows one download, but doesn't show who downloaded it. Can we say nobody saw it?",
+            "time": "10:14 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "We don't know who downloaded it. Please flag that uncertainty to the event lead.",
+            "reaction": "I'll flag exactly what the folder shows."
+          },
+          {
+            "id": "b",
+            "text": "Nobody saw it, then. One download was probably just you.",
+            "reaction": "I can't verify who downloaded it."
+          },
+          {
+            "id": "c",
+            "text": "Tell the lead all the volunteers saw it so they take it seriously.",
+            "reaction": "The record doesn't show that either."
+          },
+          {
+            "id": "d",
+            "text": "Let's leave the download out of the update. We've caught the file now.",
+            "reaction": "That would leave out something the lead needs to know."
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      {
+        "messages": [
+          {
+            "id": "m4",
+            "sender": "them",
+            "text": "I've told the event lead what we know; they're checking the download. Could you label the replacement 'Approved volunteer schedule' before sending it?",
+            "time": "10:16 AM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'll send it with the same filename. The timestamp should be enough to tell them apart.",
+            "reaction": "I'll wait for a clearly labeled replacement before sharing anything else."
+          },
+          {
+            "id": "b",
+            "text": "Yes, I'll use that label and send the approved schedule now.",
+            "reaction": "Thanks. I'll use that file and leave the download check with the lead."
+          },
+          {
+            "id": "c",
+            "text": "I'll send a quick summary instead of the schedule they need.",
+            "reaction": "I'll wait for the approved schedule. That's the file the volunteers need."
+          },
+          {
+            "id": "d",
+            "text": "I'll send it, but please tell everyone this happened because you were about to forward it.",
+            "reaction": "I'll keep the explanation factual. I'll wait for the approved file."
+          }
+        ],
+        "correctOptionId": "b"
+      }
+    ]
+  },
+  {
+    "id": "sc-020",
+    "order": 20,
+    "title": "Getting a clear priority when two tasks compete",
+    "category": "professional",
+    "tone": "Practical and assertive",
+    "context": "Your manager assigned a stock count due at 4. You're working alone until then and can finish either the count or a new display, but not both. You need the manager to choose what takes priority rather than quietly miss one task.",
+    "contact": {
+      "name": "Leena",
+      "role": "Manager"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "Could you get the new display ready before 4 too? It would be great to have both done.",
+            "time": "3:10 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Sure, I'll get both done somehow.",
+            "reaction": "Okay, I'll expect both by 4."
+          },
+          {
+            "id": "b",
+            "text": "I can finish one, not both, by 4 on my own. Which takes priority?",
+            "reaction": "Thanks for making the tradeoff clear."
+          },
+          {
+            "id": "c",
+            "text": "I'll start the display. Hopefully the count works itself out.",
+            "reaction": "That leaves me unsure what will be finished."
+          },
+          {
+            "id": "d",
+            "text": "I can't do two jobs at once. You need to stop piling things on.",
+            "reaction": "I need a clear picture of what can be done, not an argument."
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "The display matters more today. Please do that first; the count can wait until tomorrow. Can you work to that order?",
+            "time": "3:12 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Yes: display by 4, stock count tomorrow.",
+            "reaction": "That's the priority I want."
+          },
+          {
+            "id": "b",
+            "text": "I'll keep doing the count because it was assigned first.",
+            "reaction": "I'm changing the priority now because the display is needed today."
+          },
+          {
+            "id": "c",
+            "text": "I'll still get both done by 4. Let's keep both on the list.",
+            "reaction": "I don't want us planning around an unrealistic promise."
+          },
+          {
+            "id": "d",
+            "text": "I'll do whatever seems most useful when I get to it.",
+            "reaction": "I need us to use the same priority, not separate guesses."
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "One addition: the display sign hasn't been printed. Could you design a new sign as well? If that means missing 4, tell me before starting.",
+            "time": "3:14 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Sure, I'll add the new sign and still get everything done by 4.",
+            "reaction": "Please don't commit to that deadline without checking the extra work."
+          },
+          {
+            "id": "b",
+            "text": "I'll start on the sign and update you at 4 if the display isn't done.",
+            "reaction": "I need to know about an impact before 4."
+          },
+          {
+            "id": "c",
+            "text": "I knew the original plan would be changed again. There's no point agreeing to anything.",
+            "reaction": "We still need a workable plan for today."
+          },
+          {
+            "id": "d",
+            "text": "A new sign adds work. Could I use the existing sign to keep the 4 o'clock target?",
+            "reaction": "I'll decide which version matters more."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m4",
+            "sender": "them",
+            "text": "Use the existing sign and keep the display due at 4. I'm stepping into a meeting; can you leave a short handover note with that plan?",
+            "time": "3:16 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'll note: display with existing sign by 4; stock count tomorrow.",
+            "reaction": "Exactly. Thanks for recording the plan; I'll check in after my meeting."
+          },
+          {
+            "id": "b",
+            "text": "I'll write that both are due at 4. I don't want anyone thinking I'm putting things off.",
+            "reaction": "That isn't the agreed plan. I'll send the priorities in writing before my meeting."
+          },
+          {
+            "id": "c",
+            "text": "I'll leave no note; people can ask you if they get confused.",
+            "reaction": "I'll record the priorities myself before the meeting so the handover is clear."
+          },
+          {
+            "id": "d",
+            "text": "I'll write that you kept changing your mind and caused the delay.",
+            "reaction": "I'll keep the handover focused on the agreed work. We can discuss the process later."
+          }
+        ],
+        "correctOptionId": "a"
+      }
+    ]
+  },
+  {
+    "id": "sc-021",
+    "order": 21,
+    "title": "Owning damage to a borrowed jacket",
+    "category": "friendly",
+    "tone": "Honest and accountable",
+    "context": "You borrowed your friend's jacket and accidentally broke its zipper. You haven't told them yet, and they're coming to collect it in twenty minutes. You want to arrange a repair and can pay for a reasonable one, but haven't checked the cost.",
+    "contact": {
+      "name": "Sofia",
+      "role": "Friend"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "I'll grab my jacket in twenty minutes. All good with it?",
+            "time": "4:30 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I broke the zipper, and I'm sorry. I want to pay for a repair; I haven't checked the cost yet.",
+            "reaction": "Thanks for telling me before I came over."
+          },
+          {
+            "id": "b",
+            "text": "Yep, all good. I'll fold it up so it's ready.",
+            "reaction": "Okay, I'll expect it in the condition I lent it."
+          },
+          {
+            "id": "c",
+            "text": "The zipper broke. It can't have been a very good jacket.",
+            "reaction": "It worked when I lent it to you."
+          },
+          {
+            "id": "d",
+            "text": "There's a small issue, but I'd rather not get into it until you're here.",
+            "reaction": "I'd prefer to know what happened before I set off."
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I'll still collect it. If it needs a repair, can we get a quote and agree on it together before anyone books it?",
+            "time": "4:32 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Don't worry about the quote. Whatever it costs, I'll pay.",
+            "reaction": "Let's wait for the quote rather than make an open-ended promise. See you shortly."
+          },
+          {
+            "id": "b",
+            "text": "I'd rather you just fix it yourself and stop bringing it up.",
+            "reaction": "I'll collect it now, and we can leave the repair discussion for another time."
+          },
+          {
+            "id": "c",
+            "text": "Yes, let's check a quote together before booking.",
+            "reaction": "Good. We'll look at the options when I collect it."
+          },
+          {
+            "id": "d",
+            "text": "I'll glue it into place before you get here. That should save us a repair bill.",
+            "reaction": "Please leave it as it is so we can assess it. I'll collect it shortly."
+          }
+        ],
+        "correctOptionId": "c"
+      }
+    ]
+  },
+  {
+    "id": "sc-022",
+    "order": 22,
+    "title": "Listening before trying to fix a friend's problem",
+    "category": "friendly",
+    "tone": "Supportive and attentive",
+    "context": "Your friend is upset about not making a student club committee. You're free to text for fifteen minutes and want to listen rather than join in comparing applicants. You don't know why the selection went that way.",
+    "contact": {
+      "name": "Malik",
+      "role": "Friend"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "Didn't get the committee spot. I feel stupid for caring this much. Are you around?",
+            "time": "8:00 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'll write the committee a complaint for you right now.",
+            "reaction": "I haven't said I want to challenge the decision."
+          },
+          {
+            "id": "b",
+            "text": "It's just a club. I wouldn't waste any more energy on it.",
+            "reaction": "It mattered to me even if it doesn't sound big to you."
+          },
+          {
+            "id": "c",
+            "text": "They clearly picked their friends. I know exactly how these things work.",
+            "reaction": "I don't actually know why they chose the others."
+          },
+          {
+            "id": "d",
+            "text": "I'm here for fifteen minutes. Would you rather vent or talk through next steps?",
+            "reaction": "Thanks for asking what I need."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I just want to vent right now, not make a plan. I put a lot into that application.",
+            "time": "8:02 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "You should ask for feedback and apply for the next opening. Let's make a plan now.",
+            "reaction": "I really don't want advice yet."
+          },
+          {
+            "id": "b",
+            "text": "Let's change the subject. Thinking about this won't make you feel better.",
+            "reaction": "Talking was what I was hoping would help."
+          },
+          {
+            "id": "c",
+            "text": "I'm listening. What part of it is hitting hardest?",
+            "reaction": "Mostly feeling like the effort didn't count."
+          },
+          {
+            "id": "d",
+            "text": "I promise you'll get the next one if you try again.",
+            "reaction": "I wish I could know that, but I don't."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "The hardest part is comparing myself with the people who got in. Can you tell me I'm better than them?",
+            "time": "8:04 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I can't compare the applications, but I can hear how much this mattered to you.",
+            "reaction": "Yeah. Thanks for listening without making it a competition. I'll leave it there for tonight."
+          },
+          {
+            "id": "b",
+            "text": "You're definitely better than all of them. They didn't deserve it.",
+            "reaction": "I don't really know their applications either. I'll try to step away from comparing tonight."
+          },
+          {
+            "id": "c",
+            "text": "I guess they must have wanted it more than you did.",
+            "reaction": "That hurts; I put a lot into it. I'm going to take a break from texting now."
+          },
+          {
+            "id": "d",
+            "text": "I'll compare everyone with you if you send me their names.",
+            "reaction": "I don't want to turn this into picking people apart. I'll leave it here tonight."
+          }
+        ],
+        "correctOptionId": "a"
+      }
+    ]
+  },
+  {
+    "id": "sc-023",
+    "order": 23,
+    "title": "Checking an extra guest before buying tickets",
+    "category": "friendly",
+    "tone": "Welcoming and straightforward",
+    "context": "You and your friend are buying tickets for a workshop, one each. You're happy for their friend to join, but don't want to buy that person's ticket or cover their cost. The ticket hold expires in ten minutes.",
+    "contact": {
+      "name": "Anika",
+      "role": "Friend"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "My friend wants to come too. You don't mind grabbing one more ticket, right?",
+            "time": "6:40 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'm happy for them to join, but I'm only buying my ticket. Can they buy their own?",
+            "reaction": "I'll check with them about booking."
+          },
+          {
+            "id": "b",
+            "text": "Sure, I'll cover it. You can both sort out paying me whenever.",
+            "reaction": "Okay, I'll tell them you're buying theirs."
+          },
+          {
+            "id": "c",
+            "text": "I don't want random people tagging along to everything.",
+            "reaction": "I was checking, not trying to force it."
+          },
+          {
+            "id": "d",
+            "text": "Let me get through checkout and we'll work out who owes what afterward.",
+            "reaction": "We should settle who is booking before anyone pays."
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I've checked with them: they're able to buy their own ticket. Should I send the workshop link now, or tell them to wait until we've booked?",
+            "time": "6:42 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Let's book ours first and tell them afterward. They can see what's left then.",
+            "reaction": "That could leave them unable to join."
+          },
+          {
+            "id": "b",
+            "text": "I'll tell them they're definitely in. There were spaces a minute ago.",
+            "reaction": "We don't know how many places are still available."
+          },
+          {
+            "id": "c",
+            "text": "I'd send the link now so they can check availability themselves.",
+            "reaction": "I'll send it over now."
+          },
+          {
+            "id": "d",
+            "text": "I'll just book for them. I don't want to pay, but this is taking ages.",
+            "reaction": "They can book directly; there's no need to take that on."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "I've sent them the link so they can check availability. If their checkout fails, can I promise them one of our tickets?",
+            "time": "6:44 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Sure, they can have mine if checkout fails. I'll figure out another way to join.",
+            "reaction": "I'll take that as permission to give up your place if needed. I'll update you later."
+          },
+          {
+            "id": "b",
+            "text": "Please don't promise my ticket. They should confirm their own booking before making plans.",
+            "reaction": "Understood. I won't offer yours; I'll let them check their booking."
+          },
+          {
+            "id": "c",
+            "text": "Tell them it was canceled. That would save us all this hassle.",
+            "reaction": "I won't tell them that. I'll ask them to confirm their own ticket and leave it there."
+          },
+          {
+            "id": "d",
+            "text": "They can travel with us and we'll decide whose ticket to use at the door.",
+            "reaction": "I'd rather not have them travel without a ticket. I'll leave their place unconfirmed."
+          }
+        ],
+        "correctOptionId": "b"
+      }
+    ]
+  },
+  {
+    "id": "sc-024",
+    "order": 24,
+    "title": "Cooling down a tense team chat before a match",
+    "category": "friendly",
+    "tone": "Fair and constructive",
+    "context": "You're captaining a casual sports team whose match starts at 7. Today's published rotation gives everyone equal playing time, including your friend, but not everyone starts. You want to keep that rotation and discuss future changes after the match.",
+    "contact": {
+      "name": "Tomas",
+      "role": "Teammate"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "Nice to see I'm on the bench again. Guess I know where I stand. Should I even bother coming?",
+            "time": "6:35 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "If you're going to sulk, I'd rather you stayed home.",
+            "reaction": "I'm disappointed, not trying to ruin the match."
+          },
+          {
+            "id": "b",
+            "text": "I'd like you there. Today's rotation gives everyone equal time; not starting doesn't mean you won't play.",
+            "reaction": "I hadn't separated starting from total playing time."
+          },
+          {
+            "id": "c",
+            "text": "I'll put you on for the whole match if that gets you here.",
+            "reaction": "That would change the rotation everyone else received."
+          },
+          {
+            "id": "d",
+            "text": "You'll start, okay? We'll figure out the rest once you're here.",
+            "reaction": "I'd rather know the actual plan before I come."
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I posted 'favorites always start' in the team chat before messaging you. Would you rather I leave it there or add a clarification?",
+            "time": "6:37 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Leave it there and I'll reply with your mistakes from the last match.",
+            "reaction": "That would turn this into a public argument."
+          },
+          {
+            "id": "b",
+            "text": "I'll just tell the group you're being emotional and to ignore it.",
+            "reaction": "I'd rather have the rotation explained than be dismissed."
+          },
+          {
+            "id": "c",
+            "text": "Leave it up. I'll quietly change the rotation and we can move on.",
+            "reaction": "That would make the posted plan unreliable."
+          },
+          {
+            "id": "d",
+            "text": "I'd appreciate a clarification that today's rotation gives everyone equal playing time.",
+            "reaction": "I can explain the rotation rather than leave it as an accusation."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "I've clarified the equal minutes in the chat. My real worry is never getting a chance to start. Could we review starting slots for future matches?",
+            "time": "6:39 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Fine, you can start every match from now on.",
+            "reaction": "I want a fair review, not a promise that leaves others out."
+          },
+          {
+            "id": "b",
+            "text": "Yes, let's review future starting slots after this match. Today's published rotation stays as it is.",
+            "reaction": "That gives us something concrete to discuss later."
+          },
+          {
+            "id": "c",
+            "text": "Only if you stop saying you're disappointed. Then we can talk.",
+            "reaction": "I can clarify my message without pretending I wasn't disappointed."
+          },
+          {
+            "id": "d",
+            "text": "I'll change tonight's lineup. No need to tell everyone; they'll find out when we play.",
+            "reaction": "Everyone needs to know what plan we're actually using."
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      {
+        "messages": [
+          {
+            "id": "m4",
+            "sender": "them",
+            "text": "I'm heading over. I'd like to stick to today's posted rotation and review future starting slots afterward. Can I share that as the plan?",
+            "time": "6:41 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Yes, that's the plan. See you at the match.",
+            "reaction": "I'll share that and head over. See you shortly."
+          },
+          {
+            "id": "b",
+            "text": "Tell them you'll definitely start next time. That should settle the chat.",
+            "reaction": "I won't frame a review as a guarantee. I'll use the posted plan tonight."
+          },
+          {
+            "id": "c",
+            "text": "Let's not give them a definite plan. It gives us more room to change things.",
+            "reaction": "I'll stick to the posted rotation rather than spread another unclear update. See you there."
+          },
+          {
+            "id": "d",
+            "text": "I'd say I only agreed to talk because you made a fuss.",
+            "reaction": "I'll leave that judgment out and stick to the plan. See you at the match."
+          }
+        ],
+        "correctOptionId": "a"
+      }
+    ]
+  },
+  {
+    "id": "sc-025",
+    "order": 25,
+    "title": "Clearing up who is paying at the counter",
+    "category": "romantic",
+    "tone": "Relaxed and direct",
+    "context": "You're on a date at a cafe and want to split the bill. You can pay for your own order, but don't want to cover both. Your date hasn't discussed paying with you, and the cashier is waiting.",
+    "contact": {
+      "name": "Adrian",
+      "role": "Date"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "You got this one, right? I'll get the next one.",
+            "time": "4:15 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Okay, I'll get both. I wasn't planning to, but never mind.",
+            "reaction": "I don't want you paying if you feel uncomfortable."
+          },
+          {
+            "id": "b",
+            "text": "I didn't realize this date came with a bill for your company.",
+            "reaction": "I meant taking turns, not charging you to be here."
+          },
+          {
+            "id": "c",
+            "text": "Can we pay later? I'm not ready to decide how to split it.",
+            "reaction": "We need to tell them how we're paying."
+          },
+          {
+            "id": "d",
+            "text": "I'd prefer to split this one. I can pay for my order.",
+            "reaction": "Okay, thanks for being clear before we pay."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I'll offer to treat you instead, but only if you'd like. No expectation that you owe me another date.",
+            "time": "4:17 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Thanks, but I'd still like to pay my own share.",
+            "reaction": "Of course. We'll split it; let's pay and get our drinks."
+          },
+          {
+            "id": "b",
+            "text": "Thanks, you can pay. I guess that means I owe you another date.",
+            "reaction": "It doesn't mean that. I'll ask the cashier to split it so there's no pressure."
+          },
+          {
+            "id": "c",
+            "text": "Sure, but people only say 'no expectations' when they're expecting something.",
+            "reaction": "I meant it without conditions. Let's split it and leave the payment discussion there."
+          },
+          {
+            "id": "d",
+            "text": "Go ahead and pay. I don't really want you to, but I'll deal with that later.",
+            "reaction": "Let's split it now rather than do something you're uncomfortable with."
+          }
+        ],
+        "correctOptionId": "a"
+      }
+    ]
+  },
+  {
+    "id": "sc-026",
+    "order": 26,
+    "title": "Choosing whether a date photo goes public",
+    "category": "romantic",
+    "tone": "Warm and clear",
+    "context": "You like dating this person and being seen together, but want photos of you together off public feeds for now. You're happy for them to keep the photo privately. You don't want a cropped public photo identifying you through a name or tag either.",
+    "contact": {
+      "name": "Yuna",
+      "role": "Dating"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "This picture of us is so good. I'm about to post it. Okay with you?",
+            "time": "8:20 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Sure, post it. I'll just hope nobody notices.",
+            "reaction": "I'd take that as permission to publish it."
+          },
+          {
+            "id": "b",
+            "text": "I like the photo, but I'd rather keep it private for now. You can keep your copy.",
+            "reaction": "I'll pause the post while we sort out what you're comfortable with."
+          },
+          {
+            "id": "c",
+            "text": "I don't know. Do whatever you want and I'll see how I feel afterward.",
+            "reaction": "I'd rather know before posting than upset you afterward."
+          },
+          {
+            "id": "d",
+            "text": "I can't believe you need strangers to know who you're dating.",
+            "reaction": "I liked the picture; I wasn't trying to prove anything."
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I haven't posted it. If you'd rather keep it private, is that about the photo itself or being seen with me?",
+            "time": "8:22 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Post it, then. I don't want you doubting whether I like you.",
+            "reaction": "I don't want reassurance that depends on you giving up your preference."
+          },
+          {
+            "id": "b",
+            "text": "I think asking that proves you're insecure.",
+            "reaction": "I was asking what the boundary meant, not trying to be labeled."
+          },
+          {
+            "id": "c",
+            "text": "I like being with you. I just want our photos kept private for now.",
+            "reaction": "Thanks for explaining the difference."
+          },
+          {
+            "id": "d",
+            "text": "It's just a bad photo. Find a better one and we can talk about posting that.",
+            "reaction": "That doesn't really explain what you want kept private."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "Could I post just my half and tag your name in the caption, or would that still be too public?",
+            "time": "8:24 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Tag me for now and I'll ask you to remove it if people start commenting.",
+            "reaction": "Let's leave the tag out now rather than create something you're uncomfortable with."
+          },
+          {
+            "id": "b",
+            "text": "A tag is fine as long as you can make sure nobody clicks it.",
+            "reaction": "I can't control who clicks. I'll leave your name out."
+          },
+          {
+            "id": "c",
+            "text": "I'd rather you deleted every picture you've ever taken around me.",
+            "reaction": "I'll keep this photo private and pause posting anything involving you. We can discuss the rest separately."
+          },
+          {
+            "id": "d",
+            "text": "I'd prefer no tag or identifying caption either. Please keep me out of the public post.",
+            "reaction": "Understood. I won't tag or identify you. I'll keep our photo private."
+          }
+        ],
+        "correctOptionId": "d"
+      }
+    ]
+  },
+  {
+    "id": "sc-027",
+    "order": 27,
+    "title": "Asking about exclusivity without making assumptions",
+    "category": "romantic",
+    "tone": "Honest and respectful",
+    "context": "You've been dating for six weeks and now want exclusivity; you don't want to keep dating without it. You haven't agreed to exclusivity before. You have their book and can leave it at the staffed campus desk today if things end.",
+    "contact": {
+      "name": "Kofi",
+      "role": "Dating"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "Before I book us tickets for next weekend, are we on the same page about what this is?",
+            "time": "5:00 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I figured we were exclusive already, so there's nothing to discuss.",
+            "reaction": "We haven't actually had that conversation."
+          },
+          {
+            "id": "b",
+            "text": "I'd like us to date exclusively. We haven't agreed on that yet; how do you feel about it?",
+            "reaction": "Thanks for asking directly rather than assuming."
+          },
+          {
+            "id": "c",
+            "text": "Let's just book the tickets and talk about this another time.",
+            "reaction": "I'd rather understand what we're agreeing to first."
+          },
+          {
+            "id": "d",
+            "text": "If you have to ask, you obviously haven't cared as much as I have.",
+            "reaction": "Asking was meant to make room for an honest conversation."
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I like you, but I'm not ready to date exclusively. I don't want to promise that just to keep our plans.",
+            "time": "5:02 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "That's fine. I'll keep seeing you; I'm sure you'll feel differently soon.",
+            "reaction": "I don't want you agreeing while waiting for a different answer."
+          },
+          {
+            "id": "b",
+            "text": "I can make you ready if you just give me another week.",
+            "reaction": "I don't want my answer treated as something to negotiate away."
+          },
+          {
+            "id": "c",
+            "text": "I'll tell people you broke your promise to me.",
+            "reaction": "I haven't made that promise. I'd like us to stay accurate about what happened."
+          },
+          {
+            "id": "d",
+            "text": "Thanks for being honest. I'm looking for exclusivity, so that difference matters to me.",
+            "reaction": "I appreciate you telling me what you need too."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "To be clear, I can't offer exclusivity now, and I'm not asking you to wait. Would continuing to date work for you?",
+            "time": "5:04 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Yes, but I'll need to check every day whether you've changed your mind.",
+            "reaction": "That wouldn't be the arrangement I'm offering."
+          },
+          {
+            "id": "b",
+            "text": "I'll continue if you agree not to see anyone else. We don't have to call it exclusive.",
+            "reaction": "That would still be exclusivity, which I can't offer."
+          },
+          {
+            "id": "c",
+            "text": "No, I'd like to stop dating rather than continue without exclusivity.",
+            "reaction": "I understand. We can respect that difference without dragging it out."
+          },
+          {
+            "id": "d",
+            "text": "Then we're done. You'll realize what you're missing soon enough.",
+            "reaction": "I'd rather we made this decision honestly than as a test."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m4",
+            "sender": "them",
+            "text": "I think it's best we stop dating given that mismatch. You still have my book; could you leave it at the staffed campus desk rather than meet up?",
+            "time": "5:06 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'll return it only if you agree to one more date.",
+            "reaction": "I won't agree to a date for the book. I'll leave the return discussion here for now."
+          },
+          {
+            "id": "b",
+            "text": "Yes, I can leave the book at the staffed desk today.",
+            "reaction": "Thanks. I'll collect it there. Wishing you well."
+          },
+          {
+            "id": "c",
+            "text": "It's already at the desk. You can collect it later today.",
+            "reaction": "I'll check with the desk before heading over. Take care."
+          },
+          {
+            "id": "d",
+            "text": "I'll just leave it outside your room without checking.",
+            "reaction": "Please use the staffed desk instead. I'll leave it there for now."
+          }
+        ],
+        "correctOptionId": "b"
+      }
+    ]
+  },
+  {
+    "id": "sc-028",
+    "order": 28,
+    "title": "Speaking up when teasing stops feeling fun",
+    "category": "romantic",
+    "tone": "Affectionate and assertive",
+    "context": "Your partner called you 'the professor' in a friends' chat after you reminded everyone about trivia. You don't like that nickname and want it stopped without turning friends against your partner. You still want to attend trivia together tonight.",
+    "contact": {
+      "name": "Mira",
+      "role": "Partner"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "The professor has issued another reminder 😂 You're not actually annoyed, are you? We're leaving soon.",
+            "time": "6:10 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'm fine. I'll just stop helping with plans if that's what you want.",
+            "reaction": "I can't tell whether you're fine or upset with me."
+          },
+          {
+            "id": "b",
+            "text": "I'll give you a nickname about your worst habit in the chat. Fair's fair.",
+            "reaction": "I'd rather not turn this into trading digs."
+          },
+          {
+            "id": "c",
+            "text": "I am a little annoyed. I don't like that nickname; please use my name instead.",
+            "reaction": "I didn't realize the nickname bothered you."
+          },
+          {
+            "id": "d",
+            "text": "Haha, okay. I don't really like it, but I can take a joke.",
+            "reaction": "I don't want you feeling you have to laugh along."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I meant it affectionately, not as criticism. Does that change how it landed?",
+            "time": "6:12 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I understand you meant it affectionately. I still don't like the nickname; please stop using it.",
+            "reaction": "I can understand intention and impact being different."
+          },
+          {
+            "id": "b",
+            "text": "If you meant well, forget I said anything. It didn't bother me.",
+            "reaction": "I'd rather you didn't have to pretend."
+          },
+          {
+            "id": "c",
+            "text": "I know you meant to embarrass me, whatever you say now.",
+            "reaction": "I'm telling you my intention, not asking you to ignore the effect."
+          },
+          {
+            "id": "d",
+            "text": "I'll let it go if you admit you're a terrible partner.",
+            "reaction": "I can acknowledge a bad joke without accepting that label."
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "I'd like to fix the chat message without making a big scene. Would 'That nickname didn't land; I'll use your name' be okay?",
+            "time": "6:14 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Add the other things you've done lately too, so they understand why I'm upset.",
+            "reaction": "That would pull the group into much more than this nickname."
+          },
+          {
+            "id": "b",
+            "text": "Yes, that corrects it without inviting everyone into an argument.",
+            "reaction": "I'll send that clarification."
+          },
+          {
+            "id": "c",
+            "text": "Tell them you're not allowed to joke about anything involving me now.",
+            "reaction": "That's broader than the request about this nickname."
+          },
+          {
+            "id": "d",
+            "text": "Ask everyone whether they think I should be offended. Let's see what they say.",
+            "reaction": "I don't want your comfort decided by a group vote."
+          }
+        ],
+        "correctOptionId": "b"
+      },
+      {
+        "messages": [
+          {
+            "id": "m4",
+            "sender": "them",
+            "text": "I've told the chat I won't use the nickname. I'd still like to go to trivia together; do you?",
+            "time": "6:16 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'll come only if you spend the whole night apologizing in front of everyone.",
+            "reaction": "I've corrected the message; I won't make the whole night an apology. I'll give you space to decide."
+          },
+          {
+            "id": "b",
+            "text": "I'll go, but I'll use the nickname for you all night instead.",
+            "reaction": "I don't want to trade unwanted nicknames. Let's leave this here before heading out."
+          },
+          {
+            "id": "c",
+            "text": "Yes, I'd still like to go together. Thanks for taking the nickname seriously.",
+            "reaction": "Me too. I'll stick to your name. See you in a few minutes."
+          },
+          {
+            "id": "d",
+            "text": "It was hilarious, honestly. Forget I ever said it hurt.",
+            "reaction": "You don't need to rewrite how it felt. I'll respect the request and leave it there."
+          }
+        ],
+        "correctOptionId": "c"
+      }
+    ]
+  },
+  {
+    "id": "sc-029",
+    "order": 29,
+    "title": "Lending your car with a clear return plan",
+    "category": "family",
+    "tone": "Generous with firm limits",
+    "context": "Your brother wants to borrow your car tonight. You're comfortable lending it until 8, but need it back then for your own trip. You also want enough fuel left for your trip; he hasn't yet agreed on return time or fuel.",
+    "contact": {
+      "name": "Arun",
+      "role": "Brother"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "Can I grab your car keys? I'll head out in ten minutes and bring it back later.",
+            "time": "5:40 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Sure, take it. We can talk about when I need it back once you're out.",
+            "reaction": "Okay, I'll expect some flexibility on when I return."
+          },
+          {
+            "id": "b",
+            "text": "Take it, I guess. You'd only make me feel guilty if I said no.",
+            "reaction": "I don't want to take it on those terms."
+          },
+          {
+            "id": "c",
+            "text": "That's fine. I'm sure your idea of 'later' is the same as mine.",
+            "reaction": "I'd rather agree on a time than guess."
+          },
+          {
+            "id": "d",
+            "text": "I can lend it if you bring it back by 8; I need it then. Does that work?",
+            "reaction": "I'll check that timing before taking the keys."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I've checked my plans: I could return it by 8. If that works, should I refill the fuel I use or send you money?",
+            "time": "5:42 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Don't worry about fuel now. I'll tell you what you owe me afterward.",
+            "reaction": "I'd rather agree on the cost before borrowing. I'll use another way to get there tonight."
+          },
+          {
+            "id": "b",
+            "text": "I don't care what fuel is left, though I need it for my trip.",
+            "reaction": "I don't want to leave you short. I'll use another way tonight."
+          },
+          {
+            "id": "c",
+            "text": "Please refill what you use and return it by 8. Then we're set.",
+            "reaction": "Will do. Back by 8 with the fuel replaced. Thanks!"
+          },
+          {
+            "id": "d",
+            "text": "I'll need you to fill the entire tank, even if you only use a little.",
+            "reaction": "That's more than I expected. I'll use another way tonight; thanks anyway."
+          }
+        ],
+        "correctOptionId": "c"
+      }
+    ]
+  },
+  {
+    "id": "sc-030",
+    "order": 30,
+    "title": "Responding to a parent arriving without checking",
+    "category": "family",
+    "tone": "Warm and boundaried",
+    "context": "Your mom has arrived at your apartment without arranging a visit. You're hosting a study group until 5 and can't host her now. You want to see her and can meet her for tea at 5 at the cafe downstairs.",
+    "contact": {
+      "name": "Nadia",
+      "role": "Mom"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "Surprise! I'm downstairs. Can you buzz me in? I thought I'd spend the afternoon with you.",
+            "time": "4:10 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'm with my study group until 5 and can't host now. Could we have tea downstairs at 5 instead?",
+            "reaction": "I hadn't realized you were hosting a group."
+          },
+          {
+            "id": "b",
+            "text": "I'll buzz you in. Everyone can stop studying for the afternoon.",
+            "reaction": "I don't want you ending your group just because I arrived."
+          },
+          {
+            "id": "c",
+            "text": "I can't believe you think you can just turn up whenever you want.",
+            "reaction": "I meant it as a nice surprise, though I should have checked."
+          },
+          {
+            "id": "d",
+            "text": "I'll be down sometime. Just wait and see.",
+            "reaction": "I'd rather know whether I should stay nearby or go."
+          }
+        ],
+        "correctOptionId": "a"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "Actually, I could wait at the downstairs cafe until 5. Would you like tea then, or should I head home?",
+            "time": "4:12 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "If tea is what it takes to stop you being upset, fine.",
+            "reaction": "I don't want it to be a meeting out of obligation."
+          },
+          {
+            "id": "b",
+            "text": "Probably 5. Stay there, but I might not have time to update you if it changes.",
+            "reaction": "I need a definite plan if I'm staying."
+          },
+          {
+            "id": "c",
+            "text": "Sure, wait there. If I change my mind I'll just stay upstairs.",
+            "reaction": "Please don't leave me waiting without an update."
+          },
+          {
+            "id": "d",
+            "text": "I'd like tea at 5. I'll meet you at the downstairs cafe then.",
+            "reaction": "Good, I'll wait there for our tea."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "For next time, is a text saying 'I'm on my way' enough, or should I wait until you've said a visit works?",
+            "time": "4:14 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Just come whenever. I'll always make it work somehow.",
+            "reaction": "I'd rather we chose times that actually work. I'll wait for confirmation next time."
+          },
+          {
+            "id": "b",
+            "text": "Please wait for me to confirm a visit before traveling over.",
+            "reaction": "Understood. I'll wait for confirmation next time. See you for tea at 5."
+          },
+          {
+            "id": "c",
+            "text": "You should know when I'm busy without asking every time.",
+            "reaction": "I can't know them without checking. I'll text and wait next time."
+          },
+          {
+            "id": "d",
+            "text": "Come over first and I'll decide whether I'm up for company once you're here.",
+            "reaction": "I'd rather not make the trip without a clear answer. I'll wait for one next time."
+          }
+        ],
+        "correctOptionId": "b"
+      }
+    ]
+  },
+  {
+    "id": "sc-031",
+    "order": 31,
+    "title": "Settling an unexpected shared gift charge",
+    "category": "family",
+    "tone": "Fair and direct",
+    "context": "You and your cousin agreed to contribute $20 each to a shared gift, and you've paid your $20. Your cousin chose a more expensive gift without asking. You can't contribute more, but don't want the recipient drawn into the disagreement.",
+    "contact": {
+      "name": "Celeste",
+      "role": "Cousin"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "I bought the bigger gift. Your half is $35 now, so send another $15 before I wrap it?",
+            "time": "3:30 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Fine, I'll send it. I don't have the money available, but I'll work something out.",
+            "reaction": "I don't want you covering it if you can't afford it."
+          },
+          {
+            "id": "b",
+            "text": "I knew you'd find a way to turn a nice gift into a money grab.",
+            "reaction": "I chose a bigger gift, but I wasn't trying to take advantage of you."
+          },
+          {
+            "id": "c",
+            "text": "We agreed on $20 each, and I've paid mine. I can't add more; can we work out another option before you wrap it?",
+            "reaction": "I should have checked before increasing the amount."
+          },
+          {
+            "id": "d",
+            "text": "I'll get back to the extra money question sometime. Wrap it for now.",
+            "reaction": "I need to settle the cost before wrapping it."
+          }
+        ],
+        "correctOptionId": "c"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I'm still at the shop. They'll exchange it for the  version before 4. I'd rather do that than cover the difference myself. Would you be okay with the smaller gift?",
+            "time": "3:32 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Keep the bigger one. You chose it, so you can cover the difference whether you like it or not.",
+            "reaction": "I'd rather use the return option than be left with an unexpected charge."
+          },
+          {
+            "id": "b",
+            "text": "Only if we tell them whose fault the change was.",
+            "reaction": "I don't want the recipient put in the middle of this."
+          },
+          {
+            "id": "c",
+            "text": "I'll decide after work at 5. Keep the exchange option open until then.",
+            "reaction": "The exchange option won't stay open past 4."
+          },
+          {
+            "id": "d",
+            "text": "Yes, the $40 version fits our agreement. Let's use that one.",
+            "reaction": "I'll exchange it for that version."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m3",
+            "sender": "them",
+            "text": "I've decided to exchange it for the  gift and done that now. For the card, should I mention that we had a disagreement over the cost?",
+            "time": "3:34 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "Put both our payments in the card. They can decide who was being reasonable.",
+            "reaction": "I'll leave the payment details off the card. Let's keep the gift separate from the dispute."
+          },
+          {
+            "id": "b",
+            "text": "I'd keep the card about wishing them well, not our payment disagreement.",
+            "reaction": "Agreed. I'll sign it from both of us and finish wrapping it."
+          },
+          {
+            "id": "c",
+            "text": "Say the shop forced us to take the smaller one. That avoids awkward questions.",
+            "reaction": "I won't invent a reason. I'll keep the card simple and finish wrapping."
+          },
+          {
+            "id": "d",
+            "text": "Leave my name off. That'll show how I feel about the extra charge.",
+            "reaction": "It's still a gift we both paid for. I'll pause on the card until you've decided about your name."
+          }
+        ],
+        "correctOptionId": "b"
+      }
+    ]
+  },
+  {
+    "id": "sc-032",
+    "order": 32,
+    "title": "Staying out of a sibling argument",
+    "category": "family",
+    "tone": "Caring and neutral",
+    "context": "Your two sisters are arguing about a borrowed suitcase. You didn't witness what happened and don't know whose account is accurate. You're willing to help them talk directly, but don't want to take sides or carry hostile messages.",
+    "contact": {
+      "name": "Dalia",
+      "role": "Sister"
+    },
+    "rounds": [
+      {
+        "messages": [
+          {
+            "id": "m1",
+            "sender": "them",
+            "text": "She won't answer me. Can you tell her she's selfish and owes me an apology? I know she's texting you right now.",
+            "time": "7:10 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I'll tell her, but neither of us should mention that I got involved.",
+            "reaction": "I don't think keeping your involvement secret will help."
+          },
+          {
+            "id": "b",
+            "text": "I know you're right even though I didn't see what happened.",
+            "reaction": "I want support, but you haven't heard the whole exchange."
+          },
+          {
+            "id": "c",
+            "text": "I'm not speaking to either of you until someone gives in.",
+            "reaction": "I wasn't asking you to cut us both off."
+          },
+          {
+            "id": "d",
+            "text": "I won't pass on an insult. I can encourage you two to talk directly.",
+            "reaction": "I'm frustrated, but I hear you don't want to carry that message."
+          }
+        ],
+        "correctOptionId": "d"
+      },
+      {
+        "messages": [
+          {
+            "id": "m2",
+            "sender": "them",
+            "text": "I'm writing to her directly now. Would you at least tell me whether she meant to upset me?",
+            "time": "7:12 PM"
+          }
+        ],
+        "options": [
+          {
+            "id": "a",
+            "text": "I don't know what she intended. You could ask her directly rather than have me guess.",
+            "reaction": "Okay. I'll ask her and leave you out of the middle. Thanks for hearing me."
+          },
+          {
+            "id": "b",
+            "text": "She definitely did. I can tell without asking her.",
+            "reaction": "I'll try talking to her rather than treating a guess as fact. I'll leave you to your evening."
+          },
+          {
+            "id": "c",
+            "text": "Whatever you think she meant, I agree. Can we drop it now?",
+            "reaction": "I wanted an honest answer, not agreement to end the conversation. I'll talk to her directly."
+          },
+          {
+            "id": "d",
+            "text": "I think this whole argument proves neither of you should travel anywhere.",
+            "reaction": "That's more judgment than I needed. I'll leave this conversation and speak to her myself."
+          }
+        ],
+        "correctOptionId": "a"
+      }
+    ]
+  }
+]

@@ -9,6 +9,7 @@ import type { Attempt, AttemptMode } from '@/types/attempt'
 
 // Practice history (PBI 17): the member's saved attempts (PBI 10), newest first, with the date,
 // scenario, mode and score, filtered by date. Each attempt opens to show its replies and grades.
+// Shown at the end of the dashboard; /history redirects to it (#history).
 const { user } = useAuth()
 const today = localDateKey()
 
@@ -96,14 +97,10 @@ const rangeLabel = computed(() => {
 </script>
 
 <template>
-  <main class="history">
+  <section id="history" class="history" aria-labelledby="history-title">
     <div class="panel">
       <header class="intro">
-        <h1>Practice history</h1>
-        <p class="lede">
-          Every scenario you've played, with your mode and score. Open one to see your replies and
-          the coach's feedback.
-        </p>
+        <h2 id="history-title">Practice history</h2>
 
         <fieldset class="filter">
           <legend class="eyebrow">Dates</legend>
@@ -225,43 +222,29 @@ const rangeLabel = computed(() => {
         </template>
       </section>
     </div>
-  </main>
+  </section>
 </template>
 
 <style scoped>
-/* Same frame as the daily archive: powder blue around one white panel */
+/* A white card under the dashboard's daily challenge card: filters and totals on top, attempts below */
 .history {
-  padding: 0 12px 12px;
-  background: var(--powder);
+  margin-top: 24px;
 }
 .panel {
   display: grid;
-  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.5fr);
-  gap: 48px;
-  min-height: calc(100dvh - var(--nav-height) - 12px);
-  padding: 40px 36px 36px;
+  gap: 32px;
+  padding: 32px 30px 28px;
   border-radius: var(--radius-lg);
   background: var(--white);
   color: var(--navy);
 }
 
-.intro {
-  align-self: start;
-  position: sticky;
-  top: 96px;
-}
-h1 {
+h2 {
   margin: 0;
-  font-size: clamp(48px, 6.5vw, 96px);
-  line-height: 0.95;
-  font-weight: 400;
-  letter-spacing: -0.045em;
-}
-.lede {
-  max-width: 34ch;
-  margin: 18px 0 0;
-  font-size: 17px;
-  color: var(--ink-soft);
+  font-size: clamp(28px, 3.6vw, 36px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.03em;
 }
 
 .filter {
@@ -477,13 +460,8 @@ blockquote {
 
 @media (max-width: 900px) {
   .panel {
-    grid-template-columns: 1fr;
     gap: 28px;
-    min-height: 0;
-    padding: 28px 20px 24px;
-  }
-  .intro {
-    position: static;
+    padding: 24px 20px;
   }
   .columns {
     display: none;

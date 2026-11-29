@@ -341,7 +341,7 @@ onBeforeUnmount(() => controller?.abort())
                   </p>
                   <template v-else-if="historyState === 'saved'">
                     <p>Saved to your practice history.</p>
-                    <p><RouterLink :to="{ name: 'history' }">See your history →</RouterLink></p>
+                    <p><RouterLink :to="{ name: 'dashboard', hash: '#history' }">See your history →</RouterLink></p>
                   </template>
                   <template v-else-if="historyState === 'error'">
                     <p class="alert alert-error">This attempt couldn't be saved to your history.</p>
