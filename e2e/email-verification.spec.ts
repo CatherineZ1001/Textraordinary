@@ -40,5 +40,5 @@ test('PBI 23: a new account must verify its email before the first sign-in', asy
   await page.getByLabel('Password').fill(password)
   await page.getByRole('button', { name: 'Sign in' }).click()
   await expect(page).toHaveURL(/\/dashboard$/)
-  await expect(page.getByRole('link', { name: 'Your profile' })).toHaveText('NM')
+  await expect(page.getByRole('button', { name: 'Account menu' })).toHaveText('NM')
 })
