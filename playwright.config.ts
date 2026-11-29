@@ -11,6 +11,8 @@ export default defineConfig({
   globalSetup: './e2e/global-setup.ts',
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
+  // More browsers at once can slow sign-in past its 5s timeout on a laptop
+  workers: 2,
   reporter: process.env.CI ? [['github'], ['html', { open: 'never' }]] : [['list'], ['html']],
   use: {
     baseURL: `http://localhost:${PORT}`,
@@ -19,7 +21,19 @@ export default defineConfig({
     trace: 'retain-on-failure',
   },
   // Desktop width, so the nav links aren't collapsed behind the "Menu" toggle
-  projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
+  projects: [
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] },
+      testIgnore: /admin-scenarios\.spec\.ts/,
+    },
+    {
+      name: 'admin-scenarios',
+      use: { ...devices['Desktop Chrome'] },
+      testMatch: /admin-scenarios\.spec\.ts/,
+      dependencies: ['chromium'],
+    },
+  ],
   webServer: {
     command: `npx vite build --mode test --outDir dist-e2e && npx vite preview --mode test --outDir dist-e2e --port ${PORT} --strictPort`,
     url: `http://localhost:${PORT}`,
